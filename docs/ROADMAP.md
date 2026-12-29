@@ -40,8 +40,9 @@ This is the engineering checklist for the first playable release. Player-facing 
 
 ## Phase 6 — Finances and competition
 - [x] Daily income, operating expenses, cash flow and basic financial summaries.
+- [x] Rolling 90-day financial history, recent daily statements and route-level operating profit reports.
 - [x] Distance-based fuel costs, airport fees, handling and lease expenses.
-- [ ] Basic AI airlines and route competition.
+- [~] AI airline profiles and competitor pressure influence passenger demand; competitor route launches, fleet growth and fare responses remain.
 - [~] Reputation responds to operating results; milestone progression remains to be added.
 
 ## Phase 7 — Tutorials and interface
@@ -56,7 +57,7 @@ This is the engineering checklist for the first playable release. Player-facing 
 - [ ] Desktop browser testing (requires hands-on browser testing).
 - [ ] Save/reload, backup and recovery tests.
 - [ ] Economy balancing and regression testing.
-- [~] GitHub Pages deployment workflow configured; first successful publication still needs verification.
+- [~] GitHub Pages build and artifact upload pass; deployment job currently fails and requires repository Pages configuration/diagnosis.
 
 ## Explicitly deferred from first release
 Cargo, charter/private aviation, player-owned airports, aviation subsidiaries, manufacturing, advanced research, multiplayer, player accounts, cloud saves and social systems are later-update features.
