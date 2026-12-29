@@ -195,3 +195,9 @@ test("flight logs preserve actual scheduled flight counts",()=>{
   const restored=save.decode(save.encode({company:"Schedule Air",flightLog:[{day:4,fromCode:"LHR",toCode:"AMS",flights:2,passengers:180,loadFactor:90,revenue:15000,profit:3500}]}));
   assert.equal(restored.flightLog[0].flights,2);
 });
+
+
+test("developer aircraft unlock setting survives save and restore",()=>{
+  const restored=save.decode(save.encode({company:"Dev Test Air",developerUnlockAll:true}));
+  assert.equal(restored.developerUnlockAll,true);
+});
