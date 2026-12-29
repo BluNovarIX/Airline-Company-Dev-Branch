@@ -15,5 +15,5 @@
     {"id":"av-260","releaseYear":2000,"manufacturer":"AeroVanta","name":"AV-260","type":"Long-range narrow-body","seats":260,"range":7200,"cost":142000000,"run":7600,"leaseMonthly":710000},
     {"id":"ma-330","releaseYear":2010,"manufacturer":"Meridian Aircraft","name":"MA-330","type":"Medium wide-body","seats":330,"range":10500,"cost":225000000,"run":11300,"leaseMonthly":1125000},
     {"id":"ns-410","releaseYear":2022,"manufacturer":"Northstar Aviation","name":"NS-410","type":"Ultra-long-range wide-body","seats":410,"range":16500,"cost":385000000,"run":18500,"leaseMonthly":1925000}
-  ];
+  ].sort((a,b)=>a.releaseYear-b.releaseYear);
 })(window);
