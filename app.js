@@ -94,8 +94,8 @@ function advanceDay(){if(state.bankrupt){toast("This airline is in administratio
   '<div class="field"><label>Starting facilities</label><input id="newFacilities" type="number" min="0" max="10" value="0"></div></div>'+
   '<label class="check-field"><input id="newEvents" type="checkbox"> Enable random events</label><label class="check-field"><input id="newBankruptcy" type="checkbox" checked> Enable bankruptcy and financial rescue rules</label>'+
   '<p class="sub">Your selected starter aircraft will be added to your fleet. Starting routes and facilities are saved and will be provisioned as those management systems are introduced.</p>'+
-  '<div class="modal-actions"><button class="primary" id="createCompany">Create airline</button></div>');
-  const region=document.getElementById("newRegion");
+  '<div class="modal-actions"><button id="cancelNewGame" style="display:'+ (state.gameStarted?'inline-block':'none') +'">Cancel</button><button class="primary" id="createCompany">Create airline</button></div>');
+  document.getElementById("cancelNewGame").onclick=()=>{if(state.gameStarted)closeModal()};const region=document.getElementById("newRegion");
   region.onchange=()=>document.getElementById("regionDescription").textContent=regions.find(r=>r.id===region.value).description;const yearSelect=document.getElementById("newYear"),starterSelect=document.getElementById("newStarterAircraft");const refreshStarterOptions=()=>{const available=availableAircraftForYear(Number(yearSelect.value)),previous=starterSelect.value;starterSelect.innerHTML=available.map(a=>'<option value="'+a.id+'">'+a.manufacturer+' '+a.name+' · introduced '+a.releaseYear+'</option>').join("");if(available.some(a=>a.id===previous))starterSelect.value=previous};yearSelect.onchange=refreshStarterOptions;refreshStarterOptions();
   document.getElementById("createCompany").onclick=()=>{
     const value=id=>document.getElementById(id).value;
