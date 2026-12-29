@@ -73,3 +73,6 @@ This is the engineering checklist for the first playable release. Player-facing 
 Cargo, charter/private aviation, player-owned airports, aviation subsidiaries, manufacturing, advanced research, multiplayer, player accounts, cloud saves and social systems are later-update features.
 
 - [x] Development-only admin panel in Settings for adding credits, setting reputation, unlocking all aircraft, completing milestones without rewards and advancing the game year.
+
+- [x] New-game difficulty presets now determine starting cash and reputation; every new airline receives one selected starter aircraft automatically.
+- [x] Expanded the fictional aircraft catalogue with six additional historically dated models.
