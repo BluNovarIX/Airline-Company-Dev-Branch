@@ -32,7 +32,7 @@ This is the engineering checklist for the first playable release. Player-facing 
 - [x] Weekly frequency, aircraft assignment, route removal and aircraft weekly utilisation limits.
 
 ## Phase 5 — Flight and passenger simulation
-- [x] Daily route operations report passenger totals, estimated load factors, revenue and profit; a rolling flight operations log is available.
+- [x] Scheduled weekly frequencies are distributed across actual operating days; daily route reports include passengers, load factors, revenue and profit, with a rolling flight log.\n- [~] Aircraft positioning between route origins is still abstracted.
 - [x] Aircraft condition deteriorates with use, affects reliability and can be restored through paid maintenance.
 - [x] Airline operations offices, maintenance bases and passenger lounges can be built at airports, with recurring upkeep and gameplay effects.
 - [x] Seasonal demand variation and automatic generalised staffing costs.
