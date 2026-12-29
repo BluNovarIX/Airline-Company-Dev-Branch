@@ -53,3 +53,5 @@ The first version is not yet feature-complete. Work remains on aircraft position
 The initial game focuses on passenger airlines and direct routes. Cargo, charter operations, owning airports, subsidiaries, advanced research, connecting journeys, multiplayer and cloud saves are not part of the first release.
 
 For the longer-term player-facing plans, see [Future Updates](PLAYER-FUTURE-ROADMAP.md). This page describes goals, not guaranteed delivery dates.
+
+- New airlines always start with one aircraft. Starting cash and reputation are set automatically by the selected difficulty, and the starter aircraft can be chosen from the models available in the selected year.
