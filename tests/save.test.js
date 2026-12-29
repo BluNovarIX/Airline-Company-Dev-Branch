@@ -176,3 +176,10 @@ test("airline facilities are preserved in game saves", () => {
   assert.equal(restored.facilities[0].airportCode,"LHR");
   assert.equal(restored.facilities[0].initial,true);
 });
+
+
+test("AI competitor facilities remain saved with the competitor", () => {
+  const restored = save.decode(save.encode({company:"Competitive Air",aiAirlines:[{id:"ai-0",name:"EuroConnect",hub:"AMS",cash:5000000,facilities:[{id:"facility-ai",type:"lounge",airportCode:"AMS",builtDay:1,initial:true}],fleet:[],routes:[]}]}));
+  assert.equal(restored.aiAirlines[0].facilities[0].type,"lounge");
+  assert.equal(restored.aiAirlines[0].facilities[0].airportCode,"AMS");
+});
