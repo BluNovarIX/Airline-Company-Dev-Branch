@@ -205,4 +205,4 @@ document.getElementById("routesNewBtn").onclick=routeModal;
 document.getElementById("advanceBtn").onclick=advanceDay;
 document.getElementById("modalBackdrop").addEventListener("click",e=>{if(e.target.id==="modalBackdrop")closeModal()});
 
-load();applyTheme();render();if(state.bankrupt)bankruptcyModal();else if(!state.gameStarted)newGameModal();
+load();applyTheme();render();window.addEventListener("pagehide",save);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")save()});if(state.bankrupt)bankruptcyModal();else if(!state.gameStarted)newGameModal();
