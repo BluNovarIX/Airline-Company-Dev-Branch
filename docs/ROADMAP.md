@@ -32,7 +32,10 @@ This is the engineering checklist for the first playable release. Player-facing 
 - [x] Weekly frequency, aircraft assignment, route removal and aircraft weekly utilisation limits.
 
 ## Phase 5 — Flight and passenger simulation
-- [x] Daily route operations report passenger totals, estimated load factors, revenue and profit; a rolling flight operations log is available.\n- [x] Aircraft condition deteriorates with use, affects reliability and can be restored through paid maintenance.\n- [x] Airline operations offices, maintenance bases and passenger lounges can be built at airports, with recurring upkeep and gameplay effects.\n- [x] Seasonal demand variation and automatic generalised staffing costs.
+- [x] Daily route operations report passenger totals, estimated load factors, revenue and profit; a rolling flight operations log is available.
+- [x] Aircraft condition deteriorates with use, affects reliability and can be restored through paid maintenance.
+- [x] Airline operations offices, maintenance bases and passenger lounges can be built at airports, with recurring upkeep and gameplay effects.
+- [x] Seasonal demand variation and automatic generalised staffing costs.
 - [x] Initial route-based passenger demand model using airport demand and competition settings.
 - [x] Economy, Premium Economy, Business and First Class seat configuration and route selection.
 - [x] Route-level pricing strategies (value, balanced and premium) with demand trade-offs.
@@ -45,7 +48,10 @@ This is the engineering checklist for the first playable release. Player-facing 
 - [x] Distance-based fuel costs, airport fees, handling and lease expenses.
 - [x] AI airlines start with the same cash, starting aircraft, starting route count and reputation as the player; starting resources are derived from the selected new-game settings.
 - [~] AI airlines now lease or purchase aircraft, launch routes and accumulate operating income/costs; strategic fare responses, competitor-specific demand modelling and broader network optimisation remain.
-- [x] Reputation responds to operating results.\n- [x] One-off progression milestones award cash bonuses for fleet, route, passenger and revenue achievements.\n- [x] Business loans with daily repayments, early settlement and saved balances.\n- [x] Optional bankruptcy rules and a one-time private investment rescue offer.
+- [x] Reputation responds to operating results.
+- [x] One-off progression milestones award cash bonuses for fleet, route, passenger and revenue achievements.
+- [x] Business loans with daily repayments, early settlement and saved balances.
+- [x] Optional bankruptcy rules and a one-time private investment rescue offer.
 
 ## Phase 7 — Tutorials and interface
 - [x] Interactive first-game checklist and getting-started guide.
@@ -57,7 +63,9 @@ This is the engineering checklist for the first playable release. Player-facing 
 ## Phase 8 — Testing and first release
 - [ ] Mobile Safari and Chrome testing (requires hands-on device testing).
 - [ ] Desktop browser testing (requires hands-on browser testing).
-- [x] Automated save/reload, migration, aircraft condition, facility, loan, flight-log, milestone and financial-rule persistence tests.\n- [x] Player save export and import for portable backups.\n- [ ] Further manual save/reload and recovery tests.
+- [x] Automated save/reload, migration, aircraft condition, facility, loan, flight-log, milestone and financial-rule persistence tests.
+- [x] Player save export and import for portable backups.
+- [ ] Further manual save/reload and recovery tests.
 - [ ] Economy balancing and regression testing.
 - [x] GitHub Pages deployment from the `dev` branch succeeds; build, automated checks and publish job complete.
 
