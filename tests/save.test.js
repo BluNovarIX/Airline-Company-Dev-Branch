@@ -110,3 +110,27 @@ test("preserves route pricing strategy and onboard service level", () => {
   assert.equal(restored.routes[0].pricingStrategy,"premium");
   assert.equal(restored.routes[0].serviceLevel,"basic");
 });
+
+
+test("round-trips equal-start AI competitor resources and route networks", () => {
+  const state = {
+    company:"Fair Start Air", cash:5000000, aircraft:[], routes:[],
+    aiAirlines:[{
+      id:"ai-0",name:"EuroConnect",hub:"AMS",colour:"#e0b44d",cash:5000000,
+      reputation:50,aircraftCount:1,aircraftModelId:"av-70",
+      fleet:[{id:"EuroConnect-1",modelId:"av-70",leased:false}],
+      routes:[{fromCode:"LHR",toCode:"CDG",distance:350,frequency:7,fare:80}]
+    }]
+  };
+  const restored = save.decode(save.encode(state));
+  assert.equal(restored.aiAirlines.length,1);
+  assert.equal(restored.aiAirlines[0].cash,5000000);
+  assert.equal(restored.aiAirlines[0].aircraftCount,1);
+  assert.equal(restored.aiAirlines[0].routes[0].toCode,"CDG");
+});
+
+test("older saves migrate with an empty AI competitor roster", () => {
+  const restored = save.decode(JSON.stringify({version:2,state:{company:"Older Airline",aircraft:[],routes:[]}}));
+  assert.equal(restored.company,"Older Airline");
+  assert.deepEqual(JSON.parse(JSON.stringify(restored.aiAirlines)),[]);
+});
