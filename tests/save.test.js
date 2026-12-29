@@ -143,3 +143,11 @@ test("aircraft condition is preserved and defaults to fully serviceable for old 
   const older = save.decode(JSON.stringify({version:2,state:{company:"Legacy Air",aircraft:[{id:2,name:"MA-100",seats:100}],routes:[]}}));
   assert.equal(older.aircraft[0].condition,100);
 });
+
+
+test("business loans retain balances and repayment terms in saves", () => {
+  const restored = save.decode(save.encode({company:"Capital Air",loans:[{id:9,principal:1000000,balance:1020000,rate:.08,daysRemaining:90,dailyPayment:11334}]}));
+  assert.equal(restored.loans.length,1);
+  assert.equal(restored.loans[0].balance,1020000);
+  assert.equal(restored.loans[0].daysRemaining,90);
+});
