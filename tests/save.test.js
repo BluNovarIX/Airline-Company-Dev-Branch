@@ -151,3 +151,10 @@ test("business loans retain balances and repayment terms in saves", () => {
   assert.equal(restored.loans[0].balance,1020000);
   assert.equal(restored.loans[0].daysRemaining,90);
 });
+
+
+test("flight log and completed milestones persist across saves", () => {
+  const restored = save.decode(save.encode({company:"Progress Air",flightLog:[{day:12,fromCode:"LHR",toCode:"CDG",passengers:900,loadFactor:82,revenue:90000,profit:18000}],milestones:["first-route","million-revenue"]}));
+  assert.equal(restored.flightLog[0].toCode,"CDG");
+  assert.deepEqual(JSON.parse(JSON.stringify(restored.milestones)),["first-route","million-revenue"]);
+});
