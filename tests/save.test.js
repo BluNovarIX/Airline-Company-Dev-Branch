@@ -183,3 +183,9 @@ test("AI competitor facilities remain saved with the competitor", () => {
   assert.equal(restored.aiAirlines[0].facilities[0].type,"lounge");
   assert.equal(restored.aiAirlines[0].facilities[0].airportCode,"AMS");
 });
+
+
+test("aircraft release years are retained in saved fleets",()=>{
+  const restored=save.decode(save.encode({company:"History Air",aircraft:[{id:3,name:"MA-100",manufacturer:"Meridian Aircraft",type:"Regional jet",releaseYear:1965,seats:100,range:2700,cost:46500000,run:2900,condition:100,cabin:{economy:100},livery:{}}]}));
+  assert.equal(restored.aircraft[0].releaseYear,1965);
+});
