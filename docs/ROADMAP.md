@@ -47,7 +47,7 @@ This is the engineering checklist for the first playable release. Player-facing 
 - [x] Rolling 90-day financial history, recent daily statements and route-level operating profit reports.
 - [x] Distance-based fuel costs, airport fees, handling and lease expenses.
 - [x] AI airlines start with the same cash, starting aircraft, starting route count and reputation as the player; starting resources are derived from the selected new-game settings.
-- [~] AI airlines now lease or purchase aircraft, upgrade to historically available models, launch routes, adjust fares to demand and competition, invest in facilities and accumulate operating income/costs; broader network optimisation remains.
+- [x] AI airlines start fairly, lease or purchase and upgrade aircraft as historical models unlock, launch routes, adjust fares to demand and competition, invest in facilities and simulate operating income/costs.\n- [~] Deeper network optimisation and strategic response to long-term player expansion remain.
 - [x] Reputation responds to operating results.
 - [x] One-off progression milestones award cash bonuses for fleet, route, passenger and revenue achievements.
 - [x] Business loans with daily repayments, early settlement and saved balances.
