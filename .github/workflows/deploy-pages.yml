@@ -2,7 +2,7 @@ name: Deploy browser game to GitHub Pages
 on:
   push:
     branches:
-      - development/phase-1-foundations
+      - dev
       - main
   workflow_dispatch:
 permissions:
