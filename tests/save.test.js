@@ -189,3 +189,9 @@ test("aircraft release years are retained in saved fleets",()=>{
   const restored=save.decode(save.encode({company:"History Air",aircraft:[{id:3,name:"MA-100",manufacturer:"Meridian Aircraft",type:"Regional jet",releaseYear:1965,seats:100,range:2700,cost:46500000,run:2900,condition:100,cabin:{economy:100},livery:{}}]}));
   assert.equal(restored.aircraft[0].releaseYear,1965);
 });
+
+
+test("flight logs preserve actual scheduled flight counts",()=>{
+  const restored=save.decode(save.encode({company:"Schedule Air",flightLog:[{day:4,fromCode:"LHR",toCode:"AMS",flights:2,passengers:180,loadFactor:90,revenue:15000,profit:3500}]}));
+  assert.equal(restored.flightLog[0].flights,2);
+});
