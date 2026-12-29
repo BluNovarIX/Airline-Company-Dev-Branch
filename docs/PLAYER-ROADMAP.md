@@ -14,8 +14,8 @@ Airline Company is being built as a management game for mobile and desktop web b
 - Create your airline identity with a name, colours and emblem.
 
 ### Build and manage your fleet
-- Browse a catalogue of fictional aircraft and manufacturers.
-- Buy or lease aircraft.
+- Browse a catalogue of fictional aircraft and manufacturers, with models becoming available as the game year advances.
+- Buy, lease, sell or return aircraft.
 - Assign aircraft to routes and manage their availability.
 - Monitor aircraft condition and arrange maintenance.
 - Configure cabin classes, seating capacity and interior colours.
