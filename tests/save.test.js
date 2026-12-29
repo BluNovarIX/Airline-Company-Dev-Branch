@@ -168,3 +168,11 @@ test("bankruptcy and private investment settings persist safely", () => {
   assert.equal(restored.investorEquity,15);
   assert.equal(restored.bankrupt,false);
 });
+
+
+test("airline facilities are preserved in game saves", () => {
+  const restored = save.decode(save.encode({company:"Facility Air",facilities:[{id:"facility-1",type:"maintenance",airportCode:"LHR",builtDay:4,initial:true}]}));
+  assert.equal(restored.facilities[0].type,"maintenance");
+  assert.equal(restored.facilities[0].airportCode,"LHR");
+  assert.equal(restored.facilities[0].initial,true);
+});
