@@ -9,13 +9,15 @@ Airline Company is being built as a management game for mobile and desktop web b
 ### Start your airline
 - Choose a geographical region and starting year.
 - Begin as a small new airline.
-- Customise your starting resources and challenge settings, including optional bankruptcy rules.\n- Start with facilities, on the same basis as AI competitors.
+- Customise your starting resources and challenge settings, including optional bankruptcy rules.
+- Start with facilities, on the same basis as AI competitors.
 - Create your airline identity with a name, colours and emblem.
 
 ### Build and manage your fleet
 - Browse a catalogue of fictional aircraft and manufacturers.
 - Buy or lease aircraft.
-- Assign aircraft to routes and manage their availability.\n- Monitor aircraft condition and arrange maintenance.
+- Assign aircraft to routes and manage their availability.
+- Monitor aircraft condition and arrange maintenance.
 - Configure cabin classes, seating capacity and interior colours.
 - Customise aircraft liveries and registrations.
 
@@ -32,7 +34,14 @@ Airline Company is being built as a management game for mobile and desktop web b
 - Review passenger totals, estimated load factors and route revenue.
 
 ### Run the business
-- Track income, expenses, cash and basic financial performance.\n- Build operations offices, maintenance bases and passenger lounges at airports.\n- Export save backups or import them to restore a game.\n- Take business loans, make early repayments or seek a private investor when cash reserves are low.\n- Choose whether bankruptcy rules apply when creating a game.\n- Maintain aircraft as condition deteriorates through use.\n- Earn one-off milestone rewards as your airline grows.\n- Review a recent flight operations log and route profitability.
+- Track income, expenses, cash and basic financial performance.
+- Build operations offices, maintenance bases and passenger lounges at airports.
+- Export save backups or import them to restore a game.
+- Take business loans, make early repayments or seek a private investor when cash reserves are low.
+- Choose whether bankruptcy rules apply when creating a game.
+- Maintain aircraft as condition deteriorates through use.
+- Earn one-off milestone rewards as your airline grows.
+- Review a recent flight operations log and route profitability.
 - Manage fuel, airport, handling and aircraft lease costs.
 - See management guidance and use the in-game handbook and getting-started checklist.
 - Choose a dark or light interface.
