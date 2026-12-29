@@ -18,13 +18,17 @@ Airline Company is a single-player airline management game built as a static web
 - Management recommendations, getting-started checklist and in-game handbook.
 - Manual day advancement and optional automatic simulation.
 
+## Development branch
+
+Active development takes place on the `dev` branch of this repository. The original `Airline-Company` repository is retained as a backup/reference.
+
 ## Play in a browser
 
 The development branch is configured to deploy through GitHub Pages:
 
-https://blunovarix.github.io/Airline-Company/
+https://blunovarix.github.io/Airline-Company-Dev-Branch/
 
-If the site is not yet published, check the Actions tab for the latest "Deploy browser game to GitHub Pages" workflow. The repository Pages source must be set to GitHub Actions.
+The first deployment requires the repository Pages source to be set to GitHub Actions. Check the Actions tab for the latest deployment workflow before treating the address as live.
 
 ## Local preview
 
@@ -32,7 +36,7 @@ Download or clone the repository and open index.html in a modern browser. For th
 
 ## Testing
 
-Automated checks run on pushes to the development branch:
+Automated checks run on pushes to `dev` and `main`:
 
 - Browser JavaScript syntax checks.
 - Save-schema round-trip, migration and validation tests.
