@@ -15,7 +15,7 @@ This is the engineering checklist for the first playable release. Player-facing 
 ## Phase 2 — New game and airline creation
 - [x] New-game flow with region selection and browser-based first launch.
 - [~] Initial settings controls cover difficulty, starting year, economy, competitors, progression, speed and optional random events; further gameplay-rule controls remain.
-- [x] Custom starting money, aircraft, routes, reputation and facilities (resource provisioning is staged with later gameplay systems).
+- [x] Custom starting money, aircraft, routes, reputation and facilities, with equal facility starts for AI competitors.
 - [x] Airline name, tagline, emblem style and brand colours.
 
 ## Phase 3 — Aircraft and fleet
@@ -32,7 +32,7 @@ This is the engineering checklist for the first playable release. Player-facing 
 - [x] Weekly frequency, aircraft assignment, route removal and aircraft weekly utilisation limits.
 
 ## Phase 5 — Flight and passenger simulation
-- [x] Daily route operations report passenger totals, estimated load factors, revenue and profit; a rolling flight operations log is available.\n- [x] Aircraft condition deteriorates with use, affects reliability and can be restored through paid maintenance.\n- [x] Seasonal demand variation and automatic generalised staffing costs.
+- [x] Daily route operations report passenger totals, estimated load factors, revenue and profit; a rolling flight operations log is available.\n- [x] Aircraft condition deteriorates with use, affects reliability and can be restored through paid maintenance.\n- [x] Airline operations offices, maintenance bases and passenger lounges can be built at airports, with recurring upkeep and gameplay effects.\n- [x] Seasonal demand variation and automatic generalised staffing costs.
 - [x] Initial route-based passenger demand model using airport demand and competition settings.
 - [x] Economy, Premium Economy, Business and First Class seat configuration and route selection.
 - [x] Route-level pricing strategies (value, balanced and premium) with demand trade-offs.
@@ -57,7 +57,7 @@ This is the engineering checklist for the first playable release. Player-facing 
 ## Phase 8 — Testing and first release
 - [ ] Mobile Safari and Chrome testing (requires hands-on device testing).
 - [ ] Desktop browser testing (requires hands-on browser testing).
-- [x] Automated save/reload, migration, aircraft condition, loan, flight-log, milestone and financial-rule persistence tests.\n- [ ] Further manual save/reload and recovery tests.
+- [x] Automated save/reload, migration, aircraft condition, facility, loan, flight-log, milestone and financial-rule persistence tests.\n- [x] Player save export and import for portable backups.\n- [ ] Further manual save/reload and recovery tests.
 - [ ] Economy balancing and regression testing.
 - [x] GitHub Pages deployment from the `dev` branch succeeds; build, automated checks and publish job complete.
 
