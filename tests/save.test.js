@@ -134,3 +134,12 @@ test("older saves migrate with an empty AI competitor roster", () => {
   assert.equal(restored.company,"Older Airline");
   assert.deepEqual(JSON.parse(JSON.stringify(restored.aiAirlines)),[]);
 });
+
+
+test("aircraft condition is preserved and defaults to fully serviceable for old saves", () => {
+  const state = { company:"Maintenance Air", aircraft:[{id:7,name:"AV-70",manufacturer:"AeroVanta",type:"Regional",seats:70,range:1600,cost:24500000,run:1700,status:"Available",condition:63,acquisitionType:"owned",cabin:{economy:70},livery:{}}], routes:[] };
+  const restored = save.decode(save.encode(state));
+  assert.equal(restored.aircraft[0].condition,63);
+  const older = save.decode(JSON.stringify({version:2,state:{company:"Legacy Air",aircraft:[{id:2,name:"MA-100",seats:100}],routes:[]}}));
+  assert.equal(older.aircraft[0].condition,100);
+});
