@@ -47,7 +47,7 @@ Airline Company is being built as a management game for mobile and desktop web b
 - Choose a dark or light interface.
 
 ## Still being completed for the first release
-The first version is not yet feature-complete. Work remains on deeper flight scheduling and aircraft positioning, more capable competitor decisions, facilities and airport services, richer dashboards and notifications, economy balancing, browser/device testing and confirming the public game launch.
+The first version is not yet feature-complete. Work remains on aircraft positioning between route origins, deeper competitor network decisions, airport service capacity, richer notifications, economy balancing, browser/device testing and final release verification.
 
 ## What is outside the first release
 The initial game focuses on passenger airlines and direct routes. Cargo, charter operations, owning airports, subsidiaries, advanced research, connecting journeys, multiplayer and cloud saves are not part of the first release.
