@@ -1,0 +1,20 @@
+name: Prototype tests
+
+on:
+  push:
+    branches: [main, "development/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  save-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check browser JavaScript syntax
+        run: node --check app.js && node --check core/save.js && node --check data/regions.js && node --check data/aircraft.js && node --check data/airports.js && node --check data/competitors.js
+      - name: Run save-data tests
+        run: node --test tests/save.test.js tests/catalog.test.js

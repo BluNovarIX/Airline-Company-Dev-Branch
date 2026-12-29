@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b2b">
+<title>Airline Company</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand"><div class="logo">AC</div><div><div id="companyName">Airline Company</div><div class="day" id="dateLabel">Day 1 · Startup</div></div></div><div class="header-actions"><button id="settingsBtn" aria-label="Settings">⚙</button><button id="helpBtn">Help</button><button id="autoRunBtn">Auto-run</button><button id="advanceBtn" class="primary">Advance day →</button></div></header>
+<main>
+<section class="view active" id="dashboard">
+<div class="welcome"><div><div class="eyebrow">Company overview</div><h1>Good morning, CEO.</h1><p>Your airline journey starts here. Build a fleet, open routes and grow your reputation.</p></div><button id="setupBtn">✎ Company profile</button></div>
+<div class="stats">
+<div class="stat"><span>Cash balance</span><strong id="cashValue">£5.0m</strong></div>
+<div class="stat"><span>Daily revenue</span><strong id="revenueValue">£0</strong></div>
+<div class="stat"><span>Daily expenses</span><strong id="expenseValue">£0</strong></div>
+<div class="stat"><span>Fleet size</span><strong id="aircraftValue">0</strong></div>
+</div>
+<div class="layout">
+<div class="panel"><div class="panel-head"><h2>Route network</h2><button id="newRouteBtn">＋ New route</button></div><div id="routesList" class="empty">No routes yet. Open your first route to start carrying passengers.</div></div>
+<div class="panel"><h2>Business snapshot</h2><div class="activity-row"><span class="sub">Reputation</span><strong id="reputationValue">50 / 100</strong></div><div class="activity-row"><span class="sub">Passengers today</span><strong id="passengersValue">0</strong></div><div class="activity-row"><span class="sub">Operating status</span><span class="pill">Pre-launch</span></div><div class="activity-row"><span class="sub">World region</span><strong id="regionValue">Europe</strong></div><div class="activity-row"><span class="sub">Starting resources</span><strong id="resourcesValue">No extras</strong></div><div class="activity-row"><span class="sub">Next milestone</span><strong>Launch first route</strong></div></div>
+</div>
+<div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Regional competitors</h2><span class="pill" id="competitorCount">0 active</span></div><div id="competitorList"></div></div>
+<div class="panel" style="margin-top:14px"><h2>Management guidance</h2><div id="managementAdvice" class="advice-list">Your airline is ready to begin.</div></div>
+<div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Your fleet</h2><button id="buyAircraftBtn">＋ Acquire aircraft</button></div><div id="fleetList" class="empty">Your fleet is empty. Acquire an aircraft to prepare for launch.</div></div>
+</section>
+<section class="view" id="fleet"><div class="welcome"><div><div class="eyebrow">Aircraft management</div><h1>Your fleet</h1><p>Acquire aircraft and plan the cabin layout for your passengers.</p></div><button class="primary" id="fleetBuyBtn">＋ Acquire aircraft</button></div><div class="panel"><div id="fleetFullList" class="empty">No aircraft in your fleet yet.</div></div></section>
+<section class="view" id="routes"><div class="welcome"><div><div class="eyebrow">Network planning</div><h1>Routes</h1><p>Choose where to fly, set fares and build a profitable network.</p></div><button class="primary" id="routesNewBtn">＋ New route</button></div><div class="panel"><h2>Route network map</h2><div id="routeMap" class="map"></div></div><div class="panel" style="margin-top:14px"><div id="routesFullList" class="empty">No routes have been opened yet.</div></div></section>
+<section class="view" id="finance"><div class="welcome"><div><div class="eyebrow">Company accounts</div><h1>Finances</h1><p>Monitor cash flow and the financial health of your airline.</p></div></div><div class="stats"><div class="stat"><span>Cash</span><strong id="financeCash">£5.0m</strong></div><div class="stat"><span>Lifetime revenue</span><strong id="lifetimeRevenue">£0</strong></div><div class="stat"><span>Lifetime expenses</span><strong id="lifetimeExpenses">£0</strong></div><div class="stat"><span>Net profit</span><strong id="netProfit">£0</strong></div></div><div class="panel" style="margin-top:14px"><h2>Financial outlook</h2><p id="financeNote">Your airline is ready to make its first investment.</p></div></section>
+<section class="view" id="airports"><div class="welcome"><div><div class="eyebrow">Airport directory</div><h1>Airports</h1><p>Explore real-world airports in your selected region and inspect route opportunities.</p></div></div><div class="panel"><div id="airportMap" class="map map-large"></div></div><div class="panel" style="margin-top:14px"><div class="panel-head"><h2>Regional airports</h2><span class="pill" id="airportCount">0 airports</span></div><div id="airportList"></div></div></section>
+<section class="view" id="brand"><div class="welcome"><div><div class="eyebrow">Airline identity</div><h1>Brand & livery</h1><p>Build a recognisable airline identity and apply it to your fleet.</p></div><button class="primary" id="editBrandBtn">Edit brand</button></div><div class="panel"><div class="brand-preview" id="brandPreview"></div><div id="brandDetails"></div></div><div class="panel" style="margin-top:14px"><h2>Aircraft liveries</h2><div id="liveryFleet"></div></div></section>
+</main>
+<nav><button class="active" data-view="dashboard"><span class="nav-icon">▦</span>Overview</button><button data-view="fleet"><span class="nav-icon">✈</span>Fleet</button><button data-view="routes"><span class="nav-icon">⌁</span>Routes</button><button data-view="finance"><span class="nav-icon">£</span>Finances</button><button data-view="airports"><span class="nav-icon">▤</span>Airports</button><button data-view="brand"><span class="nav-icon">✦</span>Brand</button></nav>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modalContent"></div></div><div class="toast" id="toast"></div>
+<script src="core/save.js" defer></script>
+<script src="data/regions.js" defer></script>
+<script src="data/aircraft.js" defer></script>
+<script src="data/airports.js" defer></script>
+<script src="data/competitors.js" defer></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="app.js" defer></script>
+</body>
+</html>
