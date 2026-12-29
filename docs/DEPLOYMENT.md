@@ -4,9 +4,9 @@ The game is a static browser application. It is designed for mobile and desktop 
 
 ## Development preview
 
-The development branch is deployed to GitHub Pages by the deploy-pages workflow after each push. The expected address is:
+The `dev` branch is configured to deploy to GitHub Pages after each push. The expected address is:
 
-https://blunovarix.github.io/Airline-Company/
+https://blunovarix.github.io/Airline-Company-Dev-Branch/
 
 The first deployment requires the repository Pages source to be set to **GitHub Actions**. The workflow has the pages: write and id-token: write permissions required for deployment. If the repository's Pages source is not configured for Actions, the deployment job will report that setting and must be enabled in Settings → Pages.
 
