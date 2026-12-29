@@ -158,3 +158,13 @@ test("flight log and completed milestones persist across saves", () => {
   assert.equal(restored.flightLog[0].toCode,"CDG");
   assert.deepEqual(JSON.parse(JSON.stringify(restored.milestones)),["first-route","million-revenue"]);
 });
+
+
+test("bankruptcy and private investment settings persist safely", () => {
+  const restored = save.decode(save.encode({company:"Recovery Air",gameSettings:{bankruptcyEnabled:false},insolvencyDays:8,privateInvestmentUsed:true,investorEquity:15,bankrupt:false}));
+  assert.equal(restored.gameSettings.bankruptcyEnabled,false);
+  assert.equal(restored.insolvencyDays,8);
+  assert.equal(restored.privateInvestmentUsed,true);
+  assert.equal(restored.investorEquity,15);
+  assert.equal(restored.bankrupt,false);
+});
