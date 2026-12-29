@@ -2,9 +2,9 @@ name: Prototype tests
 
 on:
   push:
-    branches: [main, "development/**"]
+    branches: [main, dev]
   pull_request:
-    branches: [main]
+    branches: [main, dev]
 
 jobs:
   save-tests:
