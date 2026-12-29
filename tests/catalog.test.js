@@ -33,3 +33,9 @@ test("each regional competitor hub exists in the airport catalogue",()=>{
   const codes=new Set(window.AirportCatalog.map(a=>a.id));
   for(const c of window.CompetitorCatalog) assert.ok(codes.has(c.hub),c.name+" hub must exist");
 });
+
+
+test("fictional aircraft have historical introduction years",()=>{
+  for(const a of window.AircraftCatalog)assert.ok(Number.isInteger(a.releaseYear)&&a.releaseYear>=1940&&a.releaseYear<=2026);
+  assert.ok(window.AircraftCatalog.every((a,i,all)=>i===0||a.releaseYear>=all[i-1].releaseYear));
+});
